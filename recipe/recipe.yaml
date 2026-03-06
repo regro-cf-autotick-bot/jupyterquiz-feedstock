@@ -1,6 +1,6 @@
 context:
   name: JupyterQuiz
-  version: 2.9.6.2
+  version: "2.9.6.4"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/jupyterquiz-${{ version }}.tar.gz
-  sha256: c91b00a4a697dcce0b73e144c62068539ebddb565380e06cdcdfc94920941a31
+  sha256: 43a959c4ac3786fc7ddaf0a11700c471bfb086d263b417c2d16a0494fd5066e7
 
 build:
   number: 0
@@ -21,7 +21,7 @@ requirements:
     - flit-core >=2,<4
     - pip
   run:
-    - python >=${{ python_min }} 
+    - python >=${{ python_min }}
     - ipython
 tests:
   - python:
